@@ -174,10 +174,8 @@ struct WallRow: View, Equatable {
                     ctx.fill(Path(CGRect(x: top.minX, y: top.minY, width: top.width, height: max(1, s * 0.04))), with: .color(Theme.woodEdge.opacity(0.7)))
                     // 手前の面
                     let face = CGRect(x: foot.minX, y: foot.maxY - geo.wallH, width: s, height: geo.wallH)
-                    guard facesFloor else {
-                        ctx.fill(Path(face), with: .color(Theme.woodDeep))
-                        continue
-                    }
+                    // 部屋に面していない壁は手前の面を描かない（下の外壁が厚い板に見えないように）
+                    guard facesFloor else { continue }
                     ctx.fill(Path(face), with: .color(Theme.wood))
                     let genre = Genre.from(mask: room.goals[below]).first
                     drawShelf(&ctx, face: face, genre: genre, seed: i)
