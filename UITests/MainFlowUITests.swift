@@ -13,10 +13,30 @@ enum MainFlow {
     static let launchArguments: [String] = ["-uiTestFresh"]
 
     /// 1 操作ずつ。各操作のあとに撮る。
+    /// 案内 3 ページ → はじめての部屋（重い台車を上へ押すと滑って赤い棚の前で止まり、軽くなる → 回りこんで右へ 2 回）
+    /// → 結果 → 今夜の 1 部屋目 → ヒント → 矢印で動く → 1 手戻す → やり直す → ホームへ → 書架 → 閉じる → 夜の記録 → 閉じる → 設定 → Pro → 閉じる
     static let steps: [Step] = [
-        .tap("main.increment"),
-        .tap("main.increment"),
-        .tap("main.reset"),
+        .tap("main.onboardNext"),
+        .tap("main.onboardNext"),
+        .tap("main.onboardStart"),
+        .tap("main.tonight"),
+        .tap("pad.up"),
+        .tap("pad.left"), .tap("pad.up"), .tap("pad.up"), .tap("pad.up"),
+        .tap("pad.right"), .tap("pad.right"),
+        .tap("main.next"),
+        .tap("main.hint"),
+        .tap("pad.left"),
+        .tap("pad.up"),
+        .tap("main.undo"),
+        .tap("main.restart"),
+        .tap("main.quit"),
+        .tap("main.stacks"),
+        .tap("main.close"),
+        .tap("main.nights"),
+        .tap("main.close"),
+        .tap("main.settings"),
+        .tap("main.seePro"),
+        .tap("main.close"),
     ]
 }
 

@@ -1,42 +1,1575 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%@ · %d 部屋 · 片付けた %d": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "%@ · %d rooms · %d tidied"
           }
         }
       }
     },
-    "リセット": {
+    "%@ で Pro にする": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "Get Pro for %@"
           }
         }
       }
     },
-    "1 たす": {
+    "%@ の夜 %d / 3": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "Night of %@ · %d of 3"
           }
         }
       }
     },
-    "回数 %lld": {
+    "%@ の棚：残り %d 台": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "%@ shelf: %d carts left"
+          }
+        }
+      }
+    },
+    "%d 冊が棚へ戻りました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d books back on the shelves"
+          }
+        }
+      }
+    },
+    "%d 号室": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Room %d"
+          }
+        }
+      }
+    },
+    "%d 号室、星 %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Room %d, %d stars"
+          }
+        }
+      }
+    },
+    "%d 夜つづけて": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d-night streak"
+          }
+        }
+      }
+    },
+    "1 マス": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 tile"
+          }
+        }
+      }
+    },
+    "1 回の買い切り。広告もサブスクもありません": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One purchase. No ads, no subscription"
+          }
+        }
+      }
+    },
+    "1 手戻す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "1 手戻す・やり直すは何回でも。詰んだら、そう教えます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo and restart are unlimited. We'll tell you when it's stuck"
+          }
+        }
+      }
+    },
+    "1 部屋片付けるごとに、本館のランプが 1 つ灯ります": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each room you tidy lights one lamp in the Main Hall"
+          }
+        }
+      }
+    },
+    "2 色の台車は滑る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two colors = slides"
+          }
+        }
+      }
+    },
+    "2 色の台車は重い。止まるまで滑る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two-color carts are heavy. They slide until they hit something"
+          }
+        }
+      }
+    },
+    "2 色積んだ台車は重く、押すと壁やほかの台車まで滑ります。1 色下ろすと軽くなり、1 マスずつ動きます。戻す順番が鍵です。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two-color carts are heavy and slide until they hit something. Shelve one color and they turn light. Order is everything."
+          }
+        }
+      }
+    },
+    "2 色積んだ台車は重く、止まるまで滑る。1 色下ろすと軽くなる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two-color carts are heavy and slide. Shelve one color to lighten them"
+          }
+        }
+      }
+    },
+    "Pro で 100 部屋・過去 30 夜・司書の服": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro: 100 rooms, 30 past nights, outfits"
+          }
+        }
+      }
+    },
+    "Pro で使えます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Available with Pro"
+          }
+        }
+      }
+    },
+    "Pro をお使いいただき、ありがとうございます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanks for supporting After Hours"
+          }
+        }
+      }
+    },
+    "Pro を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Pro"
+          }
+        }
+      }
+    },
+    "Pro（購入済み）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro (purchased)"
+          }
+        }
+      }
+    },
+    "あと少しで最短": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close to par"
+          }
+        }
+      }
+    },
+    "ありがとうございます！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you!"
+          }
+        }
+      }
+    },
+    "いちばん長く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best"
+          }
+        }
+      }
+    },
+    "いまは購入できません": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases aren't available right now"
+          }
+        }
+      }
+    },
+    "えんじのベスト・紺の上着・からし色・夜明けの外套": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maroon vest, navy jacket, mustard, dawn coat"
+          }
+        }
+      }
+    },
+    "この並びでは、もう全部は戻せません。「1 手戻す」で戻れます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This layout can't be finished. Tap Undo to step back"
+          }
+        }
+      }
+    },
+    "すべて棚へ戻りました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything is back on the shelves"
+          }
+        }
+      }
+    },
+    "つづき（%d / 3 部屋目）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue (room %d of 3)"
+          }
+        }
+      }
+    },
+    "つづけた夜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streak"
+          }
+        }
+      }
+    },
+    "と": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " and "
+          }
+        }
+      }
+    },
+    "なし": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "none"
+          }
+        }
+      }
+    },
+    "のんびり": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relaxed"
+          }
+        }
+      }
+    },
+    "のんびり、片付きました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidied, at your own pace"
+          }
+        }
+      }
+    },
+    "のんびりモードとヒント無制限（書架）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relaxed mode + unlimited hints in the stacks"
+          }
+        }
+      }
+    },
+    "のんびり（手数を数えない）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relaxed (no move count)"
+          }
+        }
+      }
+    },
+    "はじめての返本": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First return"
+          }
+        }
+      }
+    },
+    "ふつう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medium"
+          }
+        }
+      }
+    },
+    "まず「1 手戻す」で、戻せる並びにしよう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo first to get back to a solvable layout"
+          }
+        }
+      }
+    },
+    "まだ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not played"
+          }
+        }
+      }
+    },
+    "むずかしい": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard"
+          }
+        }
+      }
+    },
+    "もっと部屋を：港・塔・バスの 3 館": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More rooms: Harbor, Tower, Bookmobile"
+          }
+        }
+      }
+    },
+    "やさしい": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Easy"
+          }
+        }
+      }
+    },
+    "やさしい・ふつう・むずかしいの 3 部屋。むずかしい部屋は、戻す順番で手数が変わります": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Easy, medium, hard. In the hard room, the order you shelve changes everything"
+          }
+        }
+      }
+    },
+    "やり直す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart"
+          }
+        }
+      }
+    },
+    "よふけの返本": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After Hours"
+          }
+        }
+      }
+    },
+    "よふけの返本 Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After Hours Pro"
+          }
+        }
+      }
+    },
+    "スワイプか矢印で 1 マス歩く。床をタップすると、そこまで歩く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe or tap an arrow to step. Tap the floor to walk there"
+          }
+        }
+      }
+    },
+    "ヒント": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint"
+          }
+        }
+      }
+    },
+    "ヒントが見つかりません。1 手戻してみよう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hint found. Try undoing a move"
+          }
+        }
+      }
+    },
+    "ヒント：光った矢印の向きへ（今夜あと %d 回）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint: go the glowing way (%d left tonight)"
+          }
+        }
+      }
+    },
+    "ホームへ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "ホームへ戻る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to home"
+          }
+        }
+      }
+    },
+    "上へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up"
+          }
+        }
+      }
+    },
+    "下の矢印か、盤をスワイプして歩く。台車は押せるけど引けない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe the floor or tap the arrows. Carts push, never pull"
+          }
+        }
+      }
+    },
+    "下へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Down"
+          }
+        }
+      }
+    },
+    "今夜 %d / 3 部屋": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight: %d of 3 rooms"
+          }
+        }
+      }
+    },
+    "今夜 %d / 3 部屋目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight · room %d of 3"
+          }
+        }
+      }
+    },
+    "今夜の 3 部屋": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's three rooms"
+          }
+        }
+      }
+    },
+    "今夜の 3 部屋・続けた夜・本館の灯り・片付けた部屋の遊び直しは、ずっと無料です。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's three rooms, your streak, the Main Hall lamps and replays stay free forever."
+          }
+        }
+      }
+    },
+    "今夜のヒントは使いきりました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hints left tonight"
+          }
+        }
+      }
+    },
+    "今夜の返本おしまい": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's returns: done"
+          }
+        }
+      }
+    },
+    "今夜の返本をはじめる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start tonight's returns"
+          }
+        }
+      }
+    },
+    "今夜はおしまい · もっと遊ぶ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done tonight · Play more"
+          }
+        }
+      }
+    },
+    "今夜はおしまい。明日の夜は、ちがう 3 部屋が待っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All done tonight. Three new rooms tomorrow night"
+          }
+        }
+      }
+    },
+    "効果音": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects"
+          }
+        }
+      }
+    },
+    "台車の本の色（ジャンル）と同じ色の棚の前に台車を止めると、本が棚へ戻って読書ランプが灯ります。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop a cart in front of the shelf with the same color, and its books go home. The reading lamp lights up."
+          }
+        }
+      }
+    },
+    "台車の行き先": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where the carts go"
+          }
+        }
+      }
+    },
+    "台車は押せるけど、引けない。角に押し込むと動かせなくなる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carts push but never pull. Corners are traps"
+          }
+        }
+      }
+    },
+    "右へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "司書の服": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Librarian's outfit"
+          }
+        }
+      }
+    },
+    "司書の服 4 着": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 librarian outfits"
+          }
+        }
+      }
+    },
+    "同じ色の棚の前で止まると、その色の本が棚へ戻る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop in front of the matching shelf to return those books"
+          }
+        }
+      }
+    },
+    "図書館に入る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the library"
+          }
+        }
+      }
+    },
+    "図鑑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nature"
+          }
+        }
+      }
+    },
+    "夜の記録": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Past nights"
+          }
+        }
+      }
+    },
+    "左へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "復元しました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restored"
+          }
+        }
+      }
+    },
+    "復元できる購入はありませんでした": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases to restore"
+          }
+        }
+      }
+    },
+    "忙しかった夜のぶんも、あとから遊べる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catch up on nights you missed"
+          }
+        }
+      }
+    },
+    "戻した手": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undos"
+          }
+        }
+      }
+    },
+    "戻した本": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Books shelved"
+          }
+        }
+      }
+    },
+    "手数": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moves"
+          }
+        }
+      }
+    },
+    "手数 · 目安 %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "moves · par %d"
+          }
+        }
+      }
+    },
+    "手数を数えずに、ゆっくり片付ける夜もある": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some nights, you just want to tidy slowly"
+          }
+        }
+      }
+    },
+    "承認を待っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval"
+          }
+        }
+      }
+    },
+    "押せるけど、引けない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Push, never pull"
+          }
+        }
+      }
+    },
+    "振動": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "明日の夜は、ちがう 3 部屋に台車が待っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tomorrow night, three new rooms of carts await"
+          }
+        }
+      }
+    },
+    "星": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stars"
+          }
+        }
+      }
+    },
+    "星 %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d ★"
+          }
+        }
+      }
+    },
+    "星 %d / 3": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d of 3 stars"
+          }
+        }
+      }
+    },
+    "星の代わりに、片付いたことだけ残します": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps only that you tidied, no stars"
+          }
+        }
+      }
+    },
+    "書架": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stacks"
+          }
+        }
+      }
+    },
+    "書架でもっと遊ぶ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play more in the stacks"
+          }
+        }
+      }
+    },
+    "最短の手数で、ぴったり": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfect: par or better"
+          }
+        }
+      }
+    },
+    "最短の手数（目安）以内で ★3、1.3 倍以内で ★2": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "★3 at par, ★2 within 1.3× par"
+          }
+        }
+      }
+    },
+    "本が多い台車は、止まるまで滑る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heavy carts slide until they stop"
+          }
+        }
+      }
+    },
+    "本館の灯り": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lamps of the Main Hall"
+          }
+        }
+      }
+    },
+    "本館の灯り %d / %d": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main Hall lamps %d of %d"
+          }
+        }
+      }
+    },
+    "次の部屋へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next room"
+          }
+        }
+      }
+    },
+    "次へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "歴史": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "毎夜 3 部屋。3 部屋終えると、続けた夜が 1 つ増える": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three rooms a night. Finish them to grow your streak"
+          }
+        }
+      }
+    },
+    "決まり 1": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule 1"
+          }
+        }
+      }
+    },
+    "決まり 2": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rule 2"
+          }
+        }
+      }
+    },
+    "港の図書館・塔の書庫・移動図書館のバス。どの部屋も必ず片付く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Harbor Library, Tower Stacks, the Bookmobile. Every room is solvable"
+          }
+        }
+      }
+    },
+    "灯った部屋は、書架からいつでも遊び直せます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lit rooms can be replayed anytime from the stacks"
+          }
+        }
+      }
+    },
+    "片付いた。次は順番を変えてみよう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidied. Try a different order next time"
+          }
+        }
+      }
+    },
+    "片付けた部屋": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rooms tidied"
+          }
+        }
+      }
+    },
+    "片付けた部屋は、いつでも遊び直せます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replay any room you've tidied"
+          }
+        }
+      }
+    },
+    "物語": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stories"
+          }
+        }
+      }
+    },
+    "目安まで": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moves to par"
+          }
+        }
+      }
+    },
+    "目安（最短）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par (best)"
+          }
+        }
+      }
+    },
+    "終えた夜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nights done"
+          }
+        }
+      }
+    },
+    "絵本": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picture books"
+          }
+        }
+      }
+    },
+    "角や壁ぎわに押し込むと、もう動かせません。困ったら「1 手戻す」。何回でも戻せます。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Push a cart into a corner and it's stuck. Undo as often as you like."
+          }
+        }
+      }
+    },
+    "記録はこの端末の中だけに保存します。集めて送ることはありません。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your progress stays on this device. Nothing is collected or sent."
+          }
+        }
+      }
+    },
+    "記録は無料。過去の夜を遊ぶのは Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History is free. Playing past nights is Pro"
+          }
+        }
+      }
+    },
+    "設定": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "読み込み中…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "購入できませんでした。時間をおいてもう一度": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase failed. Please try again later"
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchases"
+          }
+        }
+      }
+    },
+    "赤い本が棚へ。1 色になった台車は軽く、1 マスずつ動く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red books shelved. A one-color cart is light: it moves one tile"
+          }
+        }
+      }
+    },
+    "軽い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light"
+          }
+        }
+      }
+    },
+    "軽い台車：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light cart: %@"
+          }
+        }
+      }
+    },
+    "返却された本を、棚へ戻そう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return the books to their shelves"
+          }
+        }
+      }
+    },
+    "返却の台車を押して、本を棚へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Push the return carts. Shelve the books."
+          }
+        }
+      }
+    },
+    "通信のよい所で、あとで開き直してください。今夜の 3 部屋はそのまま遊べます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again later with a connection. Tonight's rooms are still free to play"
+          }
+        }
+      }
+    },
+    "遊び方": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        }
+      }
+    },
+    "過去 30 夜の 3 部屋": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The last 30 nights"
+          }
+        }
+      }
+    },
+    "過去 30 夜の 3 部屋を、あとから遊べます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Play the last 30 nights' rooms"
+          }
+        }
+      }
+    },
+    "部屋。残りの台車：%@。下の矢印で動けます": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Room. Carts left: %@. Use the arrows below to move"
+          }
+        }
+      }
+    },
+    "部屋が 40 → 100（3 館が増える）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "40 → 100 rooms in 3 new libraries"
+          }
+        }
+      }
+    },
+    "部屋が片付きました": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Room tidied"
+          }
+        }
+      }
+    },
+    "部屋をはじめの並びに戻しました（手数はそのまま）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Room reset (your move count stays)"
+          }
+        }
+      }
+    },
+    "重い・滑る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heavy · slides"
+          }
+        }
+      }
+    },
+    "重い台車：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heavy cart: %@"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "閉館のあと": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After closing"
+          }
+        }
+      }
+    },
+    "閉館後の図書館": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After closing time"
+          }
+        }
+      }
+    },
+    "館の灯りを消して、おやすみなさい。%d 夜つづけています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lights out. Good night. %d-night streak"
           }
         }
       }

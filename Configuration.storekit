@@ -1,0 +1,35 @@
+{
+  "identifier": "1A5E0028",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "480",
+      "familyShareable": true,
+      "internalID": "D5F00028-0001",
+      "localizations": [
+        {
+          "description": "3 館 60 部屋・過去 30 夜・司書の服・のんびり",
+          "displayName": "よふけの返本 Pro",
+          "locale": "ja"
+        },
+        {
+          "description": "60 rooms in 3 libraries, 30 past nights, outfits",
+          "displayName": "After Hours Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.enludus.daily.028.pro",
+      "referenceName": "After Hours Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_locale": "ja_JP",
+    "_storefront": "JPN"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

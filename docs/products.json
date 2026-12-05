@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
-      "referenceName": "Pro",
+      "productId": "com.enludus.daily.028.pro",
+      "referenceName": "After Hours Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、3 館の 60 部屋（港の図書館・塔の書庫・移動図書館のバス）・過去 30 夜の部屋・司書の服 4 着・のんびりモード（手数を数えない）が使えます。課金の画面は ホーム > 設定 > Pro を見る、または今夜の 3 部屋を終えたあとの結果の画面から開けます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "よふけの返本 Pro",
+          "description": "3 館 60 部屋・過去 30 夜・司書の服・のんびり"
+        },
+        {
+          "locale": "en-US",
+          "name": "After Hours Pro",
+          "description": "60 rooms in 3 libraries, 30 past nights, outfits, relaxed"
+        }
       ]
     }
   ]
