@@ -26,19 +26,22 @@ struct HomeView: View {
                 }
                 .padding(20)
             } else {
-                ScrollView {
-                    VStack(spacing: 14) {
-                        header
-                        menuRow
-                        tonightCard
-                        statsRow
-                        lampMap
+                VStack(spacing: 10) {
+                    // 見出しとメニューはスクロールの外に固定する（Duo の外側の画面で、スクロールの中のボタンが「押せない」と判定されたため）
+                    header
+                    menuRow
+                    ScrollView {
+                        VStack(spacing: 14) {
+                            tonightCard
+                            statsRow
+                            lampMap
+                        }
+                        .padding(.bottom, 12)
                     }
-                    .padding(.horizontal, 16)
-                    .padding(.top, 8)
-                    .padding(.bottom, 12)
+                    .scrollBounceBehavior(.basedOnSize)
                 }
-                .scrollBounceBehavior(.basedOnSize)
+                .padding(.horizontal, 16)
+                .padding(.top, 8)
                 .safeAreaInset(edge: .bottom) {
                     startButton
                         .padding(.horizontal, 16)

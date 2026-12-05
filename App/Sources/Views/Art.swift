@@ -62,8 +62,8 @@ struct BoardView: View {
                     .zIndex(Double(row))
             }
             ForEach(room.shelves, id: \.cell) { shelf in
-                ShelfLamp(lit: floor.remaining(shelf.genre) == 0 || model.clearing, size: geo.s * 0.5)
-                    .position(x: geo.center(shelf.cell).x + geo.s * 0.28, y: geo.cell(shelf.cell).minY - geo.wallH - geo.s * 0.02)
+                ShelfLamp(lit: floor.remaining(shelf.genre) == 0 || model.clearing, size: geo.s * 0.62)
+                    .position(x: geo.center(shelf.cell).x + geo.s * 0.22, y: geo.cell(shelf.cell).minY - geo.wallH - geo.s * 0.24)
                     .zIndex(Double(room.y(shelf.cell)) - 0.9)
             }
             ForEach(floor.carts, id: \.id) { cart in
@@ -163,13 +163,13 @@ struct WallRow: View, Equatable {
                 let s = geo.s
                 for col in 0..<room.w {
                     let i = row * room.w + col
-                    guard room.isWall(i) else { continue }
+                    guard room.isWall(i), touchesFloor(i) else { continue }
                     let foot = geo.cell(i)
                     let top = foot.offsetBy(dx: 0, dy: -geo.wallH)
                     let below = row + 1 < room.h ? i + room.w : -1
                     let facesFloor = below >= 0 && !room.isWall(below)
                     // 上の面（書架の天板）。部屋に面していない外の壁は暗くして、部屋の形を読みやすくする
-                    ctx.fill(Path(top), with: .color(facesFloor ? Theme.woodTop : Color(hex: 0x3F2818)))
+                    ctx.fill(Path(top), with: .color(facesFloor ? Theme.woodTop : Color(hex: 0x33221A)))
                     ctx.stroke(Path(top.insetBy(dx: 0.5, dy: 0.5)), with: .color(Theme.woodDeep.opacity(0.6)), lineWidth: 1)
                     ctx.fill(Path(CGRect(x: top.minX, y: top.minY, width: top.width, height: max(1, s * 0.04))), with: .color(Theme.woodEdge.opacity(0.7)))
                     // 手前の面
@@ -195,6 +195,19 @@ struct WallRow: View, Equatable {
         }
         .frame(width: geo.size.width, height: geo.size.height, alignment: .topLeading)
         .allowsHitTesting(false)
+    }
+
+    /// 床に（ななめも含めて）接する壁だけ描く。外の何もない所は夜の地のまま
+    private func touchesFloor(_ i: Int) -> Bool {
+        let x = room.x(i), y = room.y(i)
+        for dy in -1...1 {
+            for dx in -1...1 where dx != 0 || dy != 0 {
+                let nx = x + dx, ny = y + dy
+                guard nx >= 0, ny >= 0, nx < room.w, ny < room.h else { continue }
+                if !room.isWall(ny * room.w + nx) { return true }
+            }
+        }
+        return false
     }
 
     private var plates: [ShelfSpot] {
