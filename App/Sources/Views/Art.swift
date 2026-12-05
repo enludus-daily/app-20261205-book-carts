@@ -168,8 +168,8 @@ struct WallRow: View, Equatable {
                     let top = foot.offsetBy(dx: 0, dy: -geo.wallH)
                     let below = row + 1 < room.h ? i + room.w : -1
                     let facesFloor = below >= 0 && !room.isWall(below)
-                    // 上の面（書架の天板）
-                    ctx.fill(Path(top), with: .color(Theme.woodTop))
+                    // 上の面（書架の天板）。部屋に面していない外の壁は暗くして、部屋の形を読みやすくする
+                    ctx.fill(Path(top), with: .color(facesFloor ? Theme.woodTop : Color(hex: 0x3F2818)))
                     ctx.stroke(Path(top.insetBy(dx: 0.5, dy: 0.5)), with: .color(Theme.woodDeep.opacity(0.6)), lineWidth: 1)
                     ctx.fill(Path(CGRect(x: top.minX, y: top.minY, width: top.width, height: max(1, s * 0.04))), with: .color(Theme.woodEdge.opacity(0.7)))
                     // 手前の面

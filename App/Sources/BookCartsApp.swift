@@ -167,7 +167,8 @@ enum Launch {
 
     /// 最短の道を steps 手まで進める（ヒントと同じ手順）
     static func advance(_ model: AppModel, steps: Int) {
-        for d in (Solver.solution(model.room, from: model.floor) ?? []).prefix(steps) {
+        let dirs = model.history.isEmpty && !model.room.path.isEmpty ? model.room.pathDirs : (Solver.solution(model.room, from: model.floor) ?? [])
+        for d in dirs.prefix(steps) {
             model.move(d)
         }
         model.banner = nil
@@ -263,7 +264,7 @@ enum Demo {
         model.begin(.night(model.today, 1), room: room)
         await wait(1.2)
         let start = Date()
-        for d in Solver.solution(model.room) ?? [] {
+        for d in room.pathDirs {
             guard Date().timeIntervalSince(start) < 13 else { break }
             model.move(d)
             await wait(0.3)

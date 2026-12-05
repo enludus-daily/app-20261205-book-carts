@@ -27,12 +27,12 @@ struct HomeView: View {
                 .padding(20)
             } else {
                 ScrollView {
-                    VStack(spacing: 16) {
+                    VStack(spacing: 14) {
                         header
+                        menuRow
                         tonightCard
                         statsRow
                         lampMap
-                        menuRow
                     }
                     .padding(.horizontal, 16)
                     .padding(.top, 8)
@@ -202,7 +202,7 @@ struct HomeView: View {
                 Text(title).font(Theme.label(12))
             }
             .foregroundStyle(Theme.cream)
-            .frame(maxWidth: .infinity, minHeight: 58)
+            .frame(maxWidth: .infinity, minHeight: 52)
             .background(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous).fill(Theme.nightRaise))
             .overlay(RoundedRectangle(cornerRadius: Theme.radiusM, style: .continuous).stroke(Theme.brass.opacity(0.4), lineWidth: 1))
         }

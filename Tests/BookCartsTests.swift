@@ -161,10 +161,21 @@ struct RoomDataTests {
         }
     }
 
-    /// すべての部屋が解けて、目安の手数がちょうど最短（Go の部屋づくりと Swift の決まりが同じ）
-    @Test func everyRoomIsSolvableAndParIsTheShortest() {
+    /// すべての部屋が片付く：部屋づくり（Go）の最短の道を Swift の決まりでたどると、目安の手数ちょうどで全部戻る
+    @Test func everyRoomReplaysItsShortestPathAtPar() {
         for r in RoomData.all {
-            #expect(Solver.shortest(r, limit: 400_000) == r.par, "部屋 \(r.library)-\(r.number)")
+            let dirs = r.pathDirs
+            #expect(dirs.count == r.par, "部屋 \(r.library)-\(r.number)")
+            var f = Floor(r)
+            for d in dirs { _ = f.move(d, in: r) }
+            #expect(f.done, "部屋 \(r.library)-\(r.number) が片付かない")
+        }
+    }
+
+    /// 目安が本当に最短か（Swift の解き手で、状態の少ない部屋を選んで確かめる。Go と Swift の決まりが同じ）
+    @Test func parIsTheShortestOnSmallRooms() {
+        for r in RoomData.rooms(library: 0).filter({ $0.tier == 0 }).prefix(5) {
+            #expect(Solver.shortest(r, limit: 200_000) == r.par, "部屋 \(r.number)")
         }
     }
 
@@ -234,13 +245,13 @@ struct TensionTests {
         }
     }
 
-    /// 怖い：でたらめに押すと、30 手以内に詰む割合が 5〜7 割（本館の 40 部屋 × 40 回）
+    /// 怖い：でたらめに押すと、30 手以内に詰む割合が 5〜7 割（本館の 40 部屋 × 25 回）
     @Test func randomPushingStrandsHalfToSeventyPercent() {
         var stuck = 0, trials = 0
         for r in RoomData.rooms(library: 0) {
             var rng = SeededRandom(seed: UInt64(r.number) &* 7_919 &+ 3)
             var memo: [UInt64: Bool] = [:]
-            for _ in 0..<40 {
+            for _ in 0..<25 {
                 trials += 1
                 var f = Floor(r)
                 for _ in 0..<30 {

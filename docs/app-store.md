@@ -4,25 +4,26 @@
 
 | 項目 | 内容 |
 |---|---|
-| Bundle ID | com.enludus.daily.___ |
-| アプリ名 | （毎日のセッションが決める。本人の許可 2026-11-04） |
+| Bundle ID | com.enludus.daily.028 |
+| アプリ名 | よふけの返本：図書館の台車パズル / After Hours: Library Carts |
 | サポート URL | https://github.com/enludus-daily/app-20261205-book-carts/issues |
 | プライバシーポリシー URL | https://github.com/enludus-daily/app-20261205-book-carts/blob/main/PRIVACY.md |
-| 年齢区分の答え | （暴力・ギャンブル・Web 閲覧・生成 AI などの有無。API では入れないので本人が入力） |
+| 年齢区分の答え | すべて「なし」の想定（暴力・ギャンブル・Web 閲覧・生成 AI・ユーザー間の交流なし）。4+ |
 | 輸出コンプライアンス | `ITSAppUsesNonExemptEncryption = NO`（標準の暗号だけ。ビルドの答えは asc が NO で入れる） |
 
 ## 審査の危険
 
-- 4.3(b) の種類に当たらない理由：
-- 既存のアプリとの意味のある違い：
-- 長く使える価値（4.2）：
-- 他社の名前・商標・見た目を使っていないか：
-- Apple Intelligence を使う場合、使えない端末での動き：
+- 4.3(b) の種類に当たらない理由：懐中電灯・効果音・占いなどではなく、決まりと 100 部屋（すべて解けて最短手数つき）を持つパズルゲーム
+- 既存のアプリとの意味のある違い：箱押し（倉庫番の型）に「2 色積んだ台車は止まるまで滑る・棚の前で 1 色下ろすと軽くなる」を足し、戻す順番で動き方が変わる。先行（Sokoban/Push Box・Classical Sokoban+・Shelf Organizer）にない
+- 名前：「倉庫番」は他社の商標のため、アプリ名・説明に入れない（キーワードの「倉庫番」「sokoban」は遊びの型の一般名として検索に使う。気になるなら本人が外す）
+- 長く使える価値（4.2）：毎夜 3 部屋（日付の種）・続けた夜・本館の 40 の灯り・Pro の 3 館 60 部屋
+- 他社の名前・絵・見た目を使っていないか：使っていない（絵はすべて Canvas の自作）
+- Apple Intelligence：使わない
 
 ## 収益の道筋（本人が選ぶ）
 
-- 候補：なし / 投げ銭（StoreKit 2）/ 買い切り（StoreKit 2）/ 広告（AdMob。公開後に AdMob の登録・審査・app-ads.txt・プライバシー申告の変更が要る）
-- 理由：
+- 買い切りの Pro ¥480（`com.enludus.daily.028.pro`、StoreKit 2）。広告なし
+- 理由と勝算の表：README の「課金」
 
 ## App プライバシーの答え（下書き。申告は本人。公開 API がない）
 
@@ -36,6 +37,7 @@ CI の artifact `screenshots`（iPhone Duo のシミュレータ）。足りな�
 
 ## 本人がすること
 
+- [ ] 枠 028 の App を App Store Connect に足す（足したら products → TestFlight → metadata を出す）
 - [ ] App プライバシーを申告する（API がない）
 - [ ] 年齢区分を答える
 - [ ] TestFlight で動作を確かめる（内部テストのグループ `daily-internal` に自動で配信される）

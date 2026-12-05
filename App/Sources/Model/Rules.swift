@@ -69,6 +69,20 @@ struct Room: Hashable, Sendable {
     let par: Int
     /// 0 やさしい・1 ふつう・2 むずかしい
     let tier: Int
+    /// 部屋づくり（Go）が見つけた最短の道（U R D L）
+    let path: String
+
+    var pathDirs: [Dir] {
+        path.compactMap { ch in
+            switch ch {
+            case "U": .up
+            case "R": .right
+            case "D": .down
+            case "L": .left
+            default: nil
+            }
+        }
+    }
 
     var cellCount: Int { w * h }
     func x(_ i: Int) -> Int { i % w }
@@ -81,7 +95,7 @@ struct Room: Hashable, Sendable {
     }
 
     /// 文字の部屋から作る。rows：# 壁・. 床・R G Y B 棚の前（その色）。carts：位置:ビット
-    init(number: Int, library: Int, rows: [String], player: Int, carts: [(Int, UInt8)], par: Int, tier: Int) {
+    init(number: Int, library: Int, rows: [String], player: Int, carts: [(Int, UInt8)], par: Int, tier: Int, path: String = "") {
         self.number = number
         self.library = library
         self.h = rows.count
@@ -106,6 +120,7 @@ struct Room: Hashable, Sendable {
         self.carts = carts.enumerated().map { Cart(id: $0.offset, pos: $0.element.0, load: $0.element.1) }
         self.par = par
         self.tier = tier
+        self.path = path
     }
 
     /// 部屋にある棚（棚の前のマスとジャンル）

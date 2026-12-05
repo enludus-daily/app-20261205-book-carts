@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
+  "name": "よふけの返本：図書館の台車パズル",
+  "subtitle": "押すと滑る、本の台車の箱押し",
+  "primaryCategory": "GAMES",
   "secondaryCategory": "",
   "supportUrl": "https://github.com/enludus-daily/app-20261205-book-carts/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261205-book-carts/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "箱押し,倉庫番,パズル,図書館,本,台車,脳トレ,ロジック,毎日,夜,寝る前,片付け,滑る",
+  "promotionalText": "閉館後の図書館で、返却の台車を押して本を棚へ。2 色積んだ台車は重くて止まるまで滑り、1 色下ろすと軽くなる。戻す順番がすべての、毎夜 3 部屋の箱押しパズル。",
+  "description": "閉館後の図書館。返却された本の台車を押して、同じ色の棚へ戻す箱押しパズルです。\n\n台車は押せるけど、引けません。角や壁ぎわに押し込むと、もう動かせなくなります。\n\nそして本が多い台車は重い。2 色積んだ台車は、押すと止まるまで滑ります。棚の前で止めると、その色の本が棚へ戻って台車は軽くなり、1 マスずつ動くようになります。どの台車から、どの順番で戻すか。それで手数が変わります。\n\n■ 遊び方\n・スワイプか矢印で 1 マス歩く。床をタップするとそこまで歩く\n・同じ色の棚の前で台車を止めると、本が棚へ戻る\n・1 手戻す・やり直すは何回でも。詰んだら教えてくれます\n・最短の手数（目安）以内で ★3\n\n■ 毎夜\n・今夜の 3 部屋（やさしい・ふつう・むずかしい。だれでも同じ部屋）\n・続けた夜、戻した本、本館の 40 の灯り\n・片付けた部屋は書架からいつでも遊び直せる\n・どの部屋も必ず片付き、最短の手数が分かっています\n\n■ Pro（買い切り）\n・港の図書館・塔の書庫・移動図書館のバス：3 館 60 部屋\n・過去 30 夜の 3 部屋\n・司書の服 4 着\n・のんびりモード（手数を数えない）、書架でヒント無制限\n\n広告もアカウントもありません。遊んだ記録は端末の中だけに保存します。",
+  "whatToTest": "案内 3 ページ → ホームの「今夜の返本をはじめる」→ はじめての部屋（上へ押すと重い台車が滑って赤い棚の前で止まる）→ 今夜の 3 部屋。スワイプ・矢印・床のタップで歩く、1 手戻す、やり直す、ヒント（1 夜 3 回）、詰んだときの表示、書架、夜の記録、設定 > Pro を見る（購入・復元）を確かめてください。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "After Hours: Library Carts",
+    "subtitle": "A sliding book-cart puzzle",
+    "keywords": "sokoban,push,box,puzzle,library,books,cart,logic,brain,daily,night,cozy,slide",
+    "promotionalText": "After closing, push the return carts to their shelves. Two-color carts slide until they stop; shelve one color and they turn light. Three cozy rooms a night.",
+    "description": "The library has closed for the night. Push the carts of returned books to the shelves of the same color in this box-pushing puzzle.\n\nCarts push, but never pull. Shove one into a corner and it's stuck for good.\n\nAnd heavy carts slide. A cart loaded with two colors glides until it hits something. Stop it in front of a matching shelf and those books go home, the cart turns light, and it moves one tile at a time. Which cart first, and in what order? That decides your move count.\n\nHOW TO PLAY\n- Swipe or tap the arrows to step. Tap the floor to walk there\n- Stop a cart in front of the matching shelf to return those books\n- Undo and restart as often as you like. We'll tell you when a room is stuck\n- Match par for three stars\n\nEVERY NIGHT\n- Three rooms tonight: easy, medium and hard, the same for everyone\n- Night streak, books shelved, and 40 lamps in the Main Hall\n- Replay any room you've tidied from the stacks\n- Every room is solvable, with a known best move count\n\nPRO (ONE-TIME PURCHASE)\n- Harbor Library, Tower Stacks and the Bookmobile: 60 more rooms\n- The last 30 nights of rooms\n- Four librarian outfits\n- Relaxed mode (no move count) and unlimited hints in the stacks\n\nNo ads, no account. Your progress stays on your device."
   }
 }

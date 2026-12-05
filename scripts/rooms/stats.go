@@ -42,29 +42,43 @@ func fromRec(r rec) *Room {
 	return room
 }
 
-func (r *Room) solveCount(p int, cs []Cart) (int, int) {
-	dist := map[uint64]int32{key(p, cs): 0}
-	q := []node{{p, cs}}
+type pnode struct {
+	p      int
+	cs     []Cart
+	parent int
+	d      byte
+}
+
+// 最短の道（U R D L の並び）と、たどった状態の数
+func (r *Room) solvePath(p int, cs []Cart) (string, int) {
+	seen := map[uint64]bool{key(p, cs): true}
+	q := []pnode{{p, cs, -1, 0}}
 	for h := 0; h < len(q); h++ {
 		cur := q[h]
-		dd := dist[key(cur.p, cur.cs)]
 		for d := 0; d < 4; d++ {
 			np, nc, _, ok := r.step(cur.p, cur.cs, d)
 			if !ok {
 				continue
 			}
 			if len(nc) == 0 {
-				return int(dd) + 1, len(dist)
+				path := []byte{"URDL"[d]}
+				for i := h; q[i].parent >= 0; i = q[i].parent {
+					path = append(path, q[i].d)
+				}
+				for i, j := 0, len(path)-1; i < j; i, j = i+1, j-1 {
+					path[i], path[j] = path[j], path[i]
+				}
+				return string(path), len(seen)
 			}
 			k := key(np, nc)
-			if _, s := dist[k]; s {
+			if seen[k] {
 				continue
 			}
-			dist[k] = dd + 1
-			q = append(q, node{np, nc})
+			seen[k] = true
+			q = append(q, pnode{np, nc, h, "URDL"[d]})
 		}
 	}
-	return -1, len(dist)
+	return "", len(seen)
 }
 
 func stats() {
@@ -74,7 +88,7 @@ func stats() {
 		var r rec
 		json.Unmarshal(sc.Bytes(), &r)
 		room := fromRec(r)
-		opt, n := room.solveCount(room.Player, room.Carts)
-		fmt.Println(r.Seed, opt, n)
+		path, n := room.solvePath(room.Player, room.Carts)
+		fmt.Println(r.Seed, len(path), n, path)
 	}
 }

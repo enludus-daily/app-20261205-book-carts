@@ -12,8 +12,8 @@ from pathlib import Path
 recs = [json.loads(l) for l in open(sys.argv[1])]
 states = {}
 for line in open(sys.argv[2]):
-    seed, opt, n = map(int, line.split())
-    states[seed] = (opt, n)
+    f = line.split()
+    states[int(f[0])] = (int(f[1]), int(f[2]), f[3] if len(f) > 3 else '')
 
 def order_matters(r):
     if r['gh'] < 0 or r['gn'] < 0: return True
@@ -22,7 +22,8 @@ def order_matters(r):
 seen_rows = set()
 ok = []
 for r in recs:
-    opt, n = states[r['seed']]
+    opt, n, path = states[r['seed']]
+    r['path'] = path
     assert opt == r['opt'], r['seed']
     if n > 300000: continue
     k = '/'.join(r['rows']) + str(r['carts'])
@@ -59,7 +60,7 @@ for lib, rooms in libs.items():
     rooms.sort(key=lambda r: (r['tier'], r['opt']))
     for num, r in enumerate(rooms):
         carts = ','.join(f'{p}:{m}' for p, m in r['carts'])
-        lines.append(f'    "{lib}|{num}|{r["tier"]}|{r["opt"]}|{r["player"]}|{carts}|{"/".join(r["rows"])}",')
+        lines.append(f'    "{lib}|{num}|{r["tier"]}|{r["opt"]}|{r["player"]}|{carts}|{"/".join(r["rows"])}|{r["path"]}",')
         summary.append((lib, r))
 
 out = Path(__file__).resolve().parents[2] / 'App/Sources/Model/RoomData.swift'
@@ -76,14 +77,15 @@ enum RoomData {
 
     static func parse(_ line: String) -> Room? {
         let f = line.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
-        guard f.count == 7, let lib = Int(f[0]), let num = Int(f[1]), let tier = Int(f[2]), let par = Int(f[3]), let player = Int(f[4]) else { return nil }
+        guard f.count >= 7, let lib = Int(f[0]), let num = Int(f[1]), let tier = Int(f[2]), let par = Int(f[3]), let player = Int(f[4]) else { return nil }
         let carts: [(Int, UInt8)] = f[5].split(separator: ",").compactMap { part in
             let pm = part.split(separator: ":")
             guard pm.count == 2, let p = Int(pm[0]), let m = UInt8(pm[1]) else { return nil }
             return (p, m)
         }
         let rows = f[6].split(separator: "/").map(String.init)
-        return Room(number: num, library: lib, rows: rows, player: player, carts: carts, par: par, tier: tier)
+        let path = f.count > 7 ? f[7] : ""
+        return Room(number: num, library: lib, rows: rows, player: player, carts: carts, par: par, tier: tier, path: path)
     }
 
     private static let source: [String] = [

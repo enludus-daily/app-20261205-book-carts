@@ -43,6 +43,10 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         CODE_SIGN_STYLE: Automatic
+      configs:
+        # 部屋の解き手（詰みの判定・ヒント）を CI のテストでも速く回すため、Debug でも最適化する
+        Debug:
+          SWIFT_OPTIMIZATION_LEVEL: "-O"
   BookCartsTests:
     type: bundle.unit-test
     platform: iOS
