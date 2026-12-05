@@ -59,6 +59,7 @@ struct RootView: View {
         .sensoryFeedback(trigger: model.stuckTick) { _, _ in model.hapticsOn ? .error : nil }
         .sensoryFeedback(trigger: model.clearTick) { _, _ in model.hapticsOn ? .impact(weight: .heavy, intensity: 0.9) : nil }
         .modifier(WideOverride(on: Launch.scene == "wide" || Launch.scene == "widehome"))
+        .background(Theme.night.ignoresSafeArea())
         .task { await Launch.run(model) }
         .task {
             await model.purchases.load()

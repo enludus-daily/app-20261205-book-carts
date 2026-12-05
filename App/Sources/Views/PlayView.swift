@@ -18,8 +18,8 @@ struct PlayView: View {
                     }
                     VStack(spacing: 14) {
                         DestinationList(detailed: true)
-                        Spacer(minLength: 0)
                         controls
+                        Spacer(minLength: 0)
                     }
                     .frame(width: 300)
                 }
@@ -128,7 +128,7 @@ struct PlayView: View {
                             }
                         }
                 )
-                .frame(width: box.size.width, height: box.size.height)
+                .frame(width: box.size.width, height: box.size.height, alignment: sizeClass == .regular ? .top : .center)
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(boardLabel)
                 .accessibilityIdentifier("board")
